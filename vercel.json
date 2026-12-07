@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "fix/portal-header-touch-review": false
+    }
+  }
+}
