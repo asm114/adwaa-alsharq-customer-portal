@@ -1,7 +1,8 @@
 {
   "git": {
     "deploymentEnabled": {
-      "fix/portal-header-touch-review": false
+      "fix/portal-header-touch-review": false,
+      "fix/authoritative-portal-availability-20261216": false
     }
   }
 }
